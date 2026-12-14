@@ -1,0 +1,25 @@
+STUDY BUDDY — FIRST-SEMESTER REVIEWS
+Prepared December 14, 2026
+
+Upload the ZIP to Tiiny Host or another static website host that supports ZIPs.
+index.html must be at the website root. Keep all folders and files together.
+For hosts that require individual files, extract the ZIP and upload its contents.
+Open the host's website address, then choose Biology review or Geometry review.
+
+Included:
+- Biology: 74 textbook-checked questions, references, heads-up notes and everyday examples.
+- Geometry: 45 new-number problems, diagrams, worked answers and short examples.
+- Review by topic/chapter, search, mixed 20-question tests, full tests and topic tests.
+- Autosave after each answer and question navigation; reload or return to resume.
+- Scoring, answer review, missed-question retries and up to 50 saved results per subject.
+- Both original review sheets and locally included fonts. No external services required.
+
+This standalone site has no accounts, AI tutor or account-based syncing.
+Saved results and unfinished tests are stored only in this browser on this device.
+Keep using the same website address, browser and device to resume a test.
+Clearing site data, private browsing or blocked storage can prevent saving.
+If saving fails, keep the page open and use Retry autosave.
+Older biology-only results can remain accessible when replacing the site at the same
+website origin, provided the browser's site data has not been cleared.
+Moving to a different host/address does not transfer previous progress.
+School IT may still need to approve your host's website address.
